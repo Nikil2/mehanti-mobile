@@ -1,15 +1,17 @@
 {
   "expo": {
-    "name": "FYP-mobile",
-    "slug": "FYP-mobile",
+    "name": "Mehnati",
+    "slug": "mehnati-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mehnati.mobile"
     },
     "android": {
+      "package": "com.mehnati.mobile",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +22,24 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "image": "./assets/icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c3bd04fa-2aab-47d1-851b-1724445440c7"
+      }
+    },
+    "owner": "nikilgoindani"
   }
 }
